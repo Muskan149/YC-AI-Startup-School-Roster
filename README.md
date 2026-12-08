@@ -2,9 +2,6 @@
 
 <img width="800" height="453" alt="1750022334725 1" src="https://github.com/user-attachments/assets/f3972bb0-85dc-4b9f-8a4d-2c137a2df8fd" />
 
-
-## Project info
-
 YC AI SUS Roster is a semantic search app for finding people attending AI Startup School by describing them in plain language, like “researchers in AI safety”. The search engine leverages GPT-3.5-based text embeddings of the users' descriptions and Pinecone as a vector database.
 
 **Went from idea to launch in under 48 hours. Saw 75+ signups, including Stanford PhDs, YC founders, and ex-Uber and Tesla engineers.**
